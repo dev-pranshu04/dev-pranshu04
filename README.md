@@ -94,28 +94,7 @@ I'm currently deepening production-deployment and evaluation practice — the ga
 
 <br/>
 
-<!-- ── Living Chronicle ── -->
-<table border="0" cellspacing="0" cellpadding="20" style="border-radius:12px;border:1px solid #7C3AED;background:#161b22;width:100%">
-<tr><td>
 
-<img src="./assets/previews/living-chronicles.png" width="100%" style="border-radius:8px;border:1px solid #30363d;margin-bottom:16px"/>
-
-<h3>📜 The Living Chronicle — a world that isn't about you</h3>
-
-**One line:** not a hero's-journey RPG. You begin a life with no fixed origin — a random birthplace, random starting attributes, no destiny attached — inside a world that was already running before you arrived and keeps running around you, not for you.
-
-**The engineering challenge it actually solves — and where it's genuinely going:** most narrative games script the world *around* the player character. This project inverts that: the long-term architecture is a persistent, procedurally-simulated world where individual AI-driven NPCs are meant to have their own personalities, their own timelines, and their own events — independent of whether the player ever meets them. The player is one randomly-generated thread dropped into an ongoing simulation, not its protagonist. That's a materially harder systems problem than scripted RPG content, and it's why the current build is honest about being single-player and front-end-complete first: the screen-state machine, procedural birth generation, world map, and full interaction suite (Journal, NPCs, Timeline, Codex, Relationships, Inventory) are real, working React components — the deeper layer (autonomous NPC behavior, world state that evolves without the player, LLM-driven emergent events) is the architecture this build was built toward, not yet fully realized.
-
-**Memorable detail:** the hero copy says it plainly — *"Kingdoms have risen in its pages, and turned to dust between chapters. Somewhere in it, a life is about to begin — small, unwritten, unremarkable for now."* That's not flavor text. That's the design thesis.
-
-`React 19` `Vite` `Procedural generation` `Component-driven screen state`
-
-**Status:** `Deployed (v1 front-end) · world-simulation layer in progress` — [Live](https://living-chronicles-d8pw.vercel.app) · [Source](https://github.com/dev-pranshu04/Living_Chronicles)
-
-</td></tr>
-</table>
-
-<br/>
 
 <!-- ── Ghost Finder ── -->
 <table border="0" cellspacing="0" cellpadding="20" style="border-radius:12px;border:1px solid #7C3AED;background:#161b22;width:100%">
@@ -140,26 +119,7 @@ I'm currently deepening production-deployment and evaluation practice — the ga
 
 <br/>
 
-<!-- ── ResearchX ── -->
-<table border="0" cellspacing="0" cellpadding="20" style="border-radius:12px;border:1px solid #f0b429;background:#161b22;width:100%">
-<tr><td>
 
-<h3>🧪 ResearchX — idea to publication-ready draft, with the AI's work checkable at every stage</h3>
-
-**One line:** a six-stage pipeline that takes a research idea through novelty analysis, AI-generated experiment code that actually executes in a sandbox, results interpretation, manuscript assembly, and diagram generation — with every AI-authored element disclosed.
-
-**The engineering challenge it actually solves:** the easy version of this product lets an LLM write a plausible-sounding paper in one shot. ResearchX instead treats code generation as an **iterative, checkable loop** — generated code runs for real in Piston's public sandbox, and on failure the system feeds the actual execution error back to the model and retries, capped and resumable, until it converges or gives up cleanly. Diagrams are generated as **Mermaid syntax** (not image-model output, which reliably garbled flowchart labels in earlier iterations) so every diagram ships with editable, human-readable source.
-
-**Memorable detail:** there's no database. Earlier versions using managed KV/Postgres broke repeatedly as the connection flow changed — removing it removes that whole bug category, at the honest cost that progress lives per-browser until exported. For an actively-evolving pipeline, that trade was worth it.
-
-`Next.js` `Groq · Llama 3.3 70B` `Mermaid.js` `Piston sandbox execution` `CrossRef / OpenAlex / arXiv`
-
-**Status:** `Active development — API surface still changing` — [Live preview](https://research-x-neon.vercel.app) · [Source](https://github.com/dev-pranshu04/ResearchX)
-
-</td></tr>
-</table>
-
-<br/>
 
 <div align="center"><sub><a href="https://github.com/dev-pranshu04?tab=repositories">View all repositories →</a></sub></div>
 
