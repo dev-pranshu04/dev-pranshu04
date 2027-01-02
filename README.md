@@ -24,7 +24,7 @@
 
 ### About
 
-I work across machine learning, applied AI research, data engineering, and the product layer that sits on top of all three — because a model that never leaves a notebook doesn't answer anyone's question. Five projects live under this profile right now, spanning an AI analytics platform, a career-intelligence tool, a procedurally-simulated fiction world, a privacy-first social analyzer, and an agentic research pipeline. They don't share a domain. They share a discipline: **decide what the AI is allowed to touch, make everything else deterministic and checkable, and say in the README what isn't finished.**
+I work across machine learning, applied AI research, data engineering, and the product layer that sits on top of all three —  because a model that never leaves a notebook doesn't answer anyone's question. Five projects live under this profile right now, spanning an AI analytics platform, a career-intelligence tool, a procedurally-simulated fiction world, a privacy-first social analyzer, and an agentic research pipeline. They don't share a domain. They share a discipline: **decide what the AI is allowed to touch, make everything else deterministic and checkable, and say in the README what isn't finished.**
 
 I'm currently deepening production-deployment and evaluation practice — the gap between "the demo works" and "I'd trust this in front of a stranger's real data" is where most of my recent hours have gone.
 
